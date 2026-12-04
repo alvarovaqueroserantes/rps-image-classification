@@ -1,0 +1,10 @@
+tensorflow>=2.16,<2.20
+numpy>=1.26,<2.2
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+pillow>=10.2
+scikit-learn>=1.4
+imagehash>=4.3
+kaggle>=1.6
+ipykernel>=6.29
